@@ -1,10 +1,8 @@
 ---
 title: "2026 Call for Nominations for COIN-OR Board of Directors"
 date: 2026-11-04 20:00:00
-author: M. J. Saltzman
+author: Matthew Saltzman
 ---
-
-#### 2026 Call for Nominations for COIN-OR Board of Directors
 
 Nominations are solicited for candidates for the position of director
 on the Strategic Leadership Board (SLB). All positions are
@@ -38,5 +36,5 @@ must agree to be nominated and will be contacted to provide a short
 biography and statement to be distributed to the full members of the
 Foundation prior to the election.
 
-More information on the COIN-OR foundation can be found at
-https://www.coin-or.org.
+More information on the COIN-OR Foundation can be found on the
+[About the Foundation](/about-the-foundation/) page.
