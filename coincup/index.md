@@ -8,6 +8,9 @@ redirect_from:
 
 ## COIN-OR Cups & Winners
 
+  - COIN-OR INFORMS 2026 Cup: [Jan Drgona, Aaron Tuor, James Koch, Madelyn Shapiro, Rahul Birmiwal, Bruno Jacob, and Draguna Vrabie](/2026/11/04/coin-cup-2026-winner/) for [NeuroMANCER](https://github.com/pnnl/neuromancer)
+  - COIN-OR INFORMS 2025 Cup: [The NVIDIA cuOpt team](/2025/10/26/2025-coin-or-cup-award-nvidia-cuopt/) for [cuOpt](https://github.com/NVIDIA/cuopt)
+  - COIN-OR INFORMS 2024 Cup: [Haihao Lu and Jinwen Yang](/2024/10/19/2024-coin-or-cup-winner-cupdlp-jl/) for [cuPDLP.jl](https://github.com/jinwen-yang/cuPDLP.jl)
   - COIN-OR INFORMS 2023 Cup: [Sungho Shin, François Pacaud, and Mihai Anitescu](/2023/12/06/2023-coin-or-cup-awarded/) for [ExaModels](https://github.com/sshin23/ExaModels.jl) and [MadNLP](https://github.com/MadNLP/MadNLP.jl)
   - COIN-OR INFORMS 2022 Cup: [Francesco Ceccon, Joshua Haddad, Jordan Jalving, Carl D Laird, Ruth Misener, Alexander Thebelt, and Calvin Tsay](/2022/11/01/2022-coin-or-cup-winner-omlt/) for [OMLT](https://github.com/cog-imperial/OMLT)
   - COIN-OR INFORMS 2021 Cup: [Hassan Hijazi, Guanglei Wang, Ksenia Bestuzheva, Smitha Gopinath, Mertcan Yetkin, and Carleton Coffrin](/2021/11/03/2021-coin-or-cup-winners-gravity-team/) for [GRAVITY](https://github.com/coin-or/Gravity)
